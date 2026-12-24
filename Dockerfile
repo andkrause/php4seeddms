@@ -1,7 +1,7 @@
 # FROM ghcr.io/php/pie:1.6.0-bin AS pie
-FROM composer:2.10 AS composer
+FROM composer:2.11 AS composer
 
-FROM php:8.6.0-apache-trixie
+FROM php:8.6.1-apache-trixie
 
 # Update and install necessary packages
 RUN apt-get update \
